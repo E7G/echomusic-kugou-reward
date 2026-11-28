@@ -1,16 +1,20 @@
 {
-  "id": "echomusic",
-  "name": "EchoMusic 酷狗奖励",
-  "version": "0.5.0",
-  "description": "在 EchoMusic 中自动补领酷狗每日奖励、广告奖励与听歌上报",
-  "author": "OpenAI",
-  "main": "index.js",
-  "path": "echomusic",
-  "tags": ["酷狗", "每日奖励", "听歌上报", "广告奖励", "自动化"],
-  "capabilities": {
-    "kugouApi": true
-  },
+  "format": "echomod",
+  "schemaVersion": 1,
+  "id": "kugou-reward",
+  "name": "酷狗奖励助手",
+  "version": "1.0.0",
+  "description": "迁移至 EchoMusicNext SDK 的酷狗每日奖励、听歌奖励、广告奖励与 VIP 状态助手。",
+  "author": "Local adaptation",
+  "icon": "icon.svg",
+  "kind": "qml-js",
+  "entry": "entry.mjs",
   "requires": {
-    "echoMusicVersion": ">=2.2.8-beta.7"
-  }
+    "hostVersion": ">=0.1.9",
+    "sdkVersion": ">=1.0.0 <2.0.0",
+    "features": ["lifecycle", "operations", "commands", "storage", "ui.settings", "ui.state", "net.request", "playback.clock", "kugou.authSnapshot"]
+  },
+  "capabilities": ["unrestrictedNetwork", "kugouAuth"],
+  "contexts": ["main"],
+  "tags": ["酷狗", "奖励", "签到", "VIP", "自动化"]
 }
