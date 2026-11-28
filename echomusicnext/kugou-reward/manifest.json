@@ -1,0 +1,20 @@
+{
+  "format": "echomod",
+  "schemaVersion": 1,
+  "id": "kugou-reward",
+  "name": "酷狗奖励助手",
+  "version": "1.0.0",
+  "description": "迁移至 EchoMusicNext SDK 的酷狗每日奖励、听歌奖励、广告奖励与 VIP 状态助手。",
+  "author": "Local adaptation",
+  "icon": "icon.svg",
+  "kind": "qml-js",
+  "entry": "entry.mjs",
+  "requires": {
+    "hostVersion": ">=0.1.9",
+    "sdkVersion": ">=1.0.0 <2.0.0",
+    "features": ["lifecycle", "operations", "commands", "storage", "ui.settings", "ui.state", "net.request", "playback.clock", "kugou.authSnapshot"]
+  },
+  "capabilities": ["unrestrictedNetwork", "kugouAuth"],
+  "contexts": ["main"],
+  "tags": ["酷狗", "奖励", "签到", "VIP", "自动化"]
+}

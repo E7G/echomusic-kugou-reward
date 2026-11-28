@@ -1,0 +1,4 @@
+{
+  "entry": "src/entry.ts",
+  "assets": ["Settings.qml", "SettingRow.qml", "SettingsSection.qml", "icon.svg", "NOTICE.md", "LICENSE-ECHOMUSICNEXT-UI-COMPONENTS.txt"]
+}

@@ -167,3 +167,31 @@ npm test
 ## 说明与免责
 
 本插件仅调用官方活动相关接口，供学习研究。请遵守当地法律法规与酷狗服务条款，勿用于商业或违法用途。音乐平台不易，请支持正版。
+
+---
+
+## EchoMusicNext 版本（原生插件）
+
+本仓库同时提供 EchoMusicNext 原生插件迁移版，原版 EchoMusic 插件仍保留在仓库根目录，两个版本互不覆盖。
+
+- **EchoMusicNext 插件源码：** [echomusicnext/kugou-reward/](echomusicnext/kugou-reward/)
+- **预构建安装包：** [kugou-reward-1.0.0.echomod](echomusicnext/kugou-reward-1.0.0.echomod)
+- **插件说明：** [echomusicnext/kugou-reward/README.md](echomusicnext/kugou-reward/README.md)
+
+### 安装 EchoMusicNext 版本
+
+1. 下载 echomusicnext/kugou-reward-1.0.0.echomod。
+2. 在 EchoMusicNext 的插件管理器中导入该文件。
+3. 启用「酷狗奖励助手」，首次执行时按提示授权酷狗账号凭证读取和网络访问。
+4. 打开插件设置页，按需要配置每日奖励、广告奖励和听歌奖励自动化。
+
+要求 EchoMusicNext >=0.1.9，Plugin SDK 1.x。
+
+### 版本区别
+
+| 版本 | 入口 | 运行环境 |
+| --- | --- | --- |
+| EchoMusic 原版 | 仓库根目录 index.js | EchoMusic >=2.2.8-beta.7 |
+| EchoMusicNext 迁移版 | echomusicnext/kugou-reward/ | EchoMusicNext >=0.1.9 |
+
+两个版本共用酷狗奖励业务目标，但分别使用各自宿主的插件 SDK、生命周期和 UI API。请根据实际播放器选择对应版本。
